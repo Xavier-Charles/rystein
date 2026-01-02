@@ -1,10 +1,14 @@
 import Hero from "./components/home/Hero"
+import Services from "./components/home/Services"
 
 
 function App() {
 
   return (
-    <Hero />
+    <>
+      <Hero />
+      <Services />
+    </>
   )
 }
 

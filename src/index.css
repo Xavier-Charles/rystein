@@ -1,6 +1,9 @@
 @import "tailwindcss";
 
 @theme {
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Bodoni Moda", ui-serif, Georgia, serif;
+
   --color-primary-orange: #D84315;
   --color-primary-green: #3D5C2F;
   --color-accent-gold: #F57C00;
