@@ -1,4 +1,4 @@
-import { ChevronRightIcon } from "@heroicons/react/20/solid";
+// import { ChevronRightIcon } from "@heroicons/react/20/solid";
 
 const Hero = () => {
   return (
@@ -28,12 +28,15 @@ const Hero = () => {
       </svg>
       <div className="mx-auto max-w-7xl px-6 pt-10 pb-24 sm:pb-32 lg:flex lg:px-8 lg:py-40">
         <div className="mx-auto max-w-2xl lg:mx-0 lg:shrink-0 lg:pt-8">
-          <img
-            alt="Your Company"
-            src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=600"
-            className="h-11"
-          />
-          <div className="mt-24 sm:mt-32 lg:mt-16">
+          <div className="flex items-center gap-x-2">
+            <img
+              alt="Rystein Coins Logo"
+              src="/images/logo.webp"
+              className="h-11"
+            />
+            <h1 className="font-serif text-2xl font-bold text-primary-green">Rystein Coins</h1>
+          </div>
+          {/* <div className="mt-24 sm:mt-32 lg:mt-16">
             <a href="#" className="inline-flex space-x-6">
               <span className="rounded-full bg-primary-orange/10 px-3 py-1 text-sm/6 font-semibold text-primary-orange ring-1 ring-primary-orange/20 ring-inset">
                 What's new
@@ -46,23 +49,22 @@ const Hero = () => {
                 />
               </span>
             </a>
-          </div>
+          </div> */}
           <h1 className="mt-10 text-5xl font-semibold tracking-tight text-pretty text-text-dark sm:text-7xl">
-            Deploy to the cloud with confidence
+            Business financing that helps you grow—on your terms
           </h1>
           <p className="mt-8 text-lg font-medium text-pretty text-text-dark/70 sm:text-xl/8">
-            Anim aute id magna aliqua ad ad non deserunt sunt. Qui irure qui
-            lorem cupidatat commodo. Elit sunt amet fugiat veniam occaecat.
+            Get fast, flexible funding designed for small businesses. Apply in minutes, get clear terms, and focus on building—not paperwork.
           </p>
           <div className="mt-10 flex items-center gap-x-6">
             <a
               href="#"
               className="rounded-md bg-primary-orange px-3.5 py-2.5 text-sm font-semibold text-white shadow-xs hover:bg-primary-orange-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-orange"
             >
-              Get started
+              Check your eligibility
             </a>
             <a href="#" className="text-sm/6 font-semibold text-primary-green">
-              Learn more <span aria-hidden="true">→</span>
+              View how it works <span aria-hidden="true">→</span>
             </a>
           </div>
         </div>
@@ -71,10 +73,10 @@ const Hero = () => {
             <div className="-m-2 rounded-xl bg-primary-green/5 p-2 ring-1 ring-primary-green/10 ring-inset lg:-m-4 lg:rounded-2xl lg:p-4">
               <img
                 alt="App screenshot"
-                src="https://tailwindcss.com/plus-assets/img/component-images/project-app-screenshot.png"
-                width={2432}
-                height={1442}
-                className="w-304 rounded-md bg-white shadow-xl ring-1 ring-primary-green/10"
+                src="/images/hero.webp"
+                width={1024}
+                height={1024}
+                className="h-100 w-170 sm:h-150 sm:w-230 object-cover rounded-md bg-white shadow-xl ring-1 ring-primary-green/10"
               />
             </div>
           </div>
